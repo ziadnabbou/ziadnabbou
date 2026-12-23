@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Mohamed Ziad Nabbou, AI and Data Engineering, Full Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#0369a1"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22c55e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g fill="#ffffff" opacity="0.14">
+    <circle cx="90" cy="60" r="3"/><circle cx="160" cy="110" r="2"/><circle cx="240" cy="50" r="2.5"/>
+    <circle cx="980" cy="70" r="3"/><circle cx="1060" cy="130" r="2"/><circle cx="1120" cy="55" r="2.5"/>
+    <circle cx="880" cy="45" r="2"/><circle cx="60" cy="180" r="2"/><circle cx="1140" cy="200" r="3"/>
+  </g>
+  <g stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5">
+    <line x1="90" y1="60" x2="160" y2="110"/><line x1="160" y1="110" x2="240" y2="50"/>
+    <line x1="980" y1="70" x2="1060" y2="130"/><line x1="1060" y1="130" x2="1120" y2="55"/>
+    <line x1="880" y1="45" x2="980" y2="70"/>
+  </g>
+  <g fill="#7dd3fc">
+    <circle cx="90" cy="60" r="5"/><circle cx="240" cy="50" r="5"/>
+    <circle cx="980" cy="70" r="5"/><circle cx="1120" cy="55" r="5"/>
+  </g>
+  <text x="600" y="128" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">Mohamed Ziad Nabbou</text>
+  <text x="600" y="178" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#d1fae5">AI &amp; Data Engineering | Full Stack Developer</text>
+  <text x="600" y="216" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#e0f2fe" opacity="0.9">EMSI Casablanca, Morocco</text>
+  <path d="M0,248 C200,208 400,288 600,248 C800,208 1000,288 1200,248 L1200,300 L0,300 Z" fill="url(#wave)"/>
+  <path d="M0,272 C220,236 420,300 640,268 C860,236 1040,296 1200,268 L1200,300 L0,300 Z" fill="#0d1117" opacity="0.35"/>
+</svg>

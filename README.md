@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:0369a1,100:22c55e&height=230&section=header&text=Mohamed%20Ziad%20Nabbou&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Engineering%20Student%20at%20EMSI&descAlignY=58&descSize=17" width="100%" alt="Mohamed Ziad Nabbou" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:0369a1,100:22c55e&height=230&section=header&text=Mohamed%20Ziad%20Nabbou&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Engineering%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=17" width="100%" alt="Mohamed Ziad Nabbou" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=22C55E&center=true&vCenter=true&width=720&lines=Building+modern+web+applications;React+%2B+Django+%7C+Symfony+%7C+Java;Turning+ideas+into+real%2C+usable+products" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=22C55E&center=true&vCenter=true&width=720&lines=Specializing+in+AI+%26+Data+Engineering;Building+intelligent%2C+data-driven+products;Python+%7C+Machine+Learning+%7C+Full+Stack" alt="Typing intro" />
 
-**Crafting digital products with clean code, modern stacks and real-world impact.**
+**Building intelligent, data-driven products with clean code and modern stacks.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-ziadnabbou-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ziadnabbou)
 ![Location](https://img.shields.io/badge/Casablanca-Morocco-22c55e?style=for-the-badge&logo=googlemaps&logoColor=white)
-![EMSI](https://img.shields.io/badge/EMSI-Engineering_Student-0369a1?style=for-the-badge&logo=google-scholar&logoColor=white)
+![EMSI](https://img.shields.io/badge/EMSI-AI_%26_Data_Engineering-0369a1?style=for-the-badge&logo=google-scholar&logoColor=white)
 
 </div>
 
@@ -16,28 +16,30 @@
 
 ## About Me
 
-I'm **Mohamed Ziad Nabbou**, a full stack developer and engineering student at **EMSI Casablanca**. I build web and desktop applications that solve concrete problems: real estate platforms, secure publishing tools, and management systems for healthcare professionals.
+I'm **Mohamed Ziad Nabbou**, an engineering student at **EMSI Casablanca** specializing in **Artificial Intelligence and Data Engineering**, with a full stack development foundation. I build applications that solve concrete problems: real estate platforms, secure publishing tools, and management systems for healthcare professionals, and I'm now bringing data and intelligence into everything I ship.
 
+- Specializing in **AI and Data Engineering**: machine learning, data pipelines and analytics
 - Currently building **full stack web applications** with React, Django and Symfony
 - Working with **Java** on desktop management software
-- Interested in **clean architecture, secure backends and great user experience**
+- Interested in **intelligent systems, clean architecture and secure backends**
 - Open to collaborating on **ambitious student and open source projects**
-- Ask me about **React, Django, Symfony, Java or PostgreSQL**
+- Ask me about **Python, machine learning, data, React, Django or PostgreSQL**
 
 ```javascript
 const ziad = {
   name: "Mohamed Ziad Nabbou",
-  role: "Full Stack Developer | Engineering Student",
+  role: "AI & Data Engineering Student | Full Stack Developer",
   school: "EMSI Casablanca",
   location: "Casablanca, Morocco",
   code: ["JavaScript", "TypeScript", "Python", "PHP", "Java"],
   technologies: {
+    aiAndData: ["Python", "Machine Learning", "Data Pipelines", "SQL", "Pandas"],
     frontend: ["React", "HTML5", "CSS3", "Tailwind CSS"],
     backend: ["Django", "Symfony", "Node.js"],
     database: ["PostgreSQL", "Supabase", "SQLite", "MySQL"],
     tools: ["Git", "GitHub", "VS Code", "Docker", "Postman"]
   },
-  currentFocus: "Building scalable, secure web applications",
+  currentFocus: "AI & Data Engineering: intelligent, data-driven products",
   funFact: "I turn coffee into commits"
 };
 ```
@@ -51,24 +53,24 @@ const ziad = {
 <tr>
 <td width="33%" align="center">
 <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="100"><br>
-<strong>Web Development</strong><br>
-Full stack applications<br>
-REST APIs and authentication<br>
-Responsive interfaces
+<strong>AI & Machine Learning</strong><br>
+Intelligent features<br>
+Models in real products<br>
+Python-first workflow
 </td>
 <td width="33%" align="center">
 <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="100"><br>
-<strong>UI / UX</strong><br>
-Modern, clean interfaces<br>
-Design systems<br>
-Mobile-first layouts
+<strong>Data Engineering</strong><br>
+Pipelines and modelling<br>
+SQL and analytics<br>
+Reliable data systems
 </td>
 <td width="33%" align="center">
 <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="100"><br>
-<strong>Desktop Apps</strong><br>
-Java and Swing<br>
-SQLite and JDBC<br>
-Management systems
+<strong>Full Stack Development</strong><br>
+React, Django, Symfony<br>
+REST APIs and auth<br>
+Java desktop apps
 </td>
 </tr>
 </table>
@@ -79,6 +81,11 @@ Management systems
 ## Tech Stack
 
 <div align="center">
+
+### AI and Data
+<p>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,pandas,numpy,opencv" alt="AI and Data" />
+</p>
 
 ### Programming Languages
 <p>
@@ -188,10 +195,6 @@ Patient records, appointments and role-based access for dentists and assistants,
   <img src="https://streak-stats.demolab.com?user=ziadnabbou&theme=dark&hide_border=true&border_radius=10&background=0D1117&stroke=22c55e&ring=22c55e&fire=22c55e&currStreakLabel=22c55e" alt="GitHub Streak" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ziadnabbou&theme=react-dark&hide_border=true&area=true&border_radius=10" width="100%" alt="Contribution Graph" />
-</div>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ziadnabbou/ziadnabbou/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ziadnabbou/ziadnabbou/output/github-contribution-grid-snake.svg">
@@ -207,18 +210,18 @@ Patient records, appointments and role-based access for dentists and assistants,
 <tr>
 <td width="33%" align="center">
 <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="100">
-<h4>Ship Real Products</h4>
-<p>Take projects from coursework to deployed, usable applications</p>
+<h4>AI Specialization</h4>
+<p>Go deep on machine learning and intelligent systems</p>
 </td>
 <td width="33%" align="center">
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100">
-<h4>Master the Stack</h4>
-<p>Go deeper on React, Django, Symfony and system design</p>
+<h4>Data Engineering</h4>
+<p>Master pipelines, warehousing and analytics at scale</p>
 </td>
 <td width="33%" align="center">
 <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100">
-<h4>Collaborate</h4>
-<p>Build with other developers and contribute to open source</p>
+<h4>Ship Real Products</h4>
+<p>Take projects from coursework to deployed, usable applications</p>
 </td>
 </tr>
 </table>

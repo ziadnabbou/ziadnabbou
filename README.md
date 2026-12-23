@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ziadnabbou/ziadnabbou/main/assets/banner.svg" width="100%" alt="Mohamed Ziad Nabbou" />
+<img src="https://raw.githubusercontent.com/ziadnabbou/ziadnabbou/main/assets/banner.gif" width="100%" alt="Mohamed Ziad Nabbou" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=22C55E&center=true&vCenter=true&width=760&lines=Ing%C3%A9nieur+Informatique+et+R%C3%A9seaux;Sp%C3%A9cialisation+AI+%26+Data+Science;Python+|+Machine+Learning+|+Full+Stack" alt="Présentation animée" />
 

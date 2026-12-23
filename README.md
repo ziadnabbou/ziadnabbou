@@ -192,15 +192,15 @@ Dossiers patients, rendez-vous et accès par rôles pour dentistes et assistants
 
 ---
 
-## Statistiques GitHub
+## GitHub Analytics
 
 <div align="center">
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=ziadnabbou&show_icons=true&locale=fr&hide_border=true&title_color=22c55e&icon_color=22c55e&text_color=c9d1d9&bg_color=0d1117&border_radius=10" alt="Statistiques GitHub de Ziad" />
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ziadnabbou&layout=compact&locale=fr&hide_border=true&title_color=22c55e&text_color=c9d1d9&bg_color=0d1117&border_radius=10" alt="Langages les plus utilisés" />
+  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=ziadnabbou&show_icons=true&hide_border=true&title_color=22c55e&icon_color=22c55e&text_color=c9d1d9&bg_color=0d1117&border_radius=10" alt="Ziad's GitHub Stats" />
+  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ziadnabbou&layout=compact&hide_border=true&title_color=22c55e&text_color=c9d1d9&bg_color=0d1117&border_radius=10" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=ziadnabbou&theme=dark&locale=fr&hide_border=true&border_radius=10&background=0D1117&stroke=22c55e&ring=22c55e&fire=22c55e&currStreakLabel=22c55e" alt="Série de contributions GitHub" />
+  <img src="https://streak-stats.demolab.com?user=ziadnabbou&theme=dark&hide_border=true&border_radius=10&background=0D1117&stroke=22c55e&ring=22c55e&fire=22c55e&currStreakLabel=22c55e" alt="GitHub Streak" />
 </div>
 
 <picture>
@@ -241,9 +241,9 @@ Dossiers patients, rendez-vous et accès par rôles pour dentistes et assistants
 
 ### *"Le code est de la poésie écrite en logique, et chaque bug n'est qu'un rebondissement."*
 
-![Vues du profil](https://komarev.com/ghpvc/?username=ziadnabbou&color=22c55e&style=for-the-badge&label=Vues+du+Profil)
-![Abonnés GitHub](https://img.shields.io/github/followers/ziadnabbou?style=for-the-badge&color=0369a1&label=Abonn%C3%A9s)
-![Étoiles GitHub](https://img.shields.io/github/stars/ziadnabbou?style=for-the-badge&color=FFD700&label=%C3%89toiles+Totales)
+![Profile Views](https://komarev.com/ghpvc/?username=ziadnabbou&color=22c55e&style=for-the-badge&label=Profile+Views)
+![GitHub followers](https://img.shields.io/github/followers/ziadnabbou?style=for-the-badge&color=0369a1&label=Followers)
+![GitHub User's stars](https://img.shields.io/github/stars/ziadnabbou?style=for-the-badge&color=FFD700&label=Total+Stars)
 
 **Mettez une étoile à mes dépôts si vous les trouvez utiles. Cela aide vraiment.**
 

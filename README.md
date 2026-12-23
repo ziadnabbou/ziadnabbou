@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:0369a1,100:22c55e&height=230&section=header&text=Mohamed%20Ziad%20Nabbou&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Engineering%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=17" width="100%" alt="Mohamed Ziad Nabbou" />
+<img src="https://raw.githubusercontent.com/ziadnabbou/ziadnabbou/main/assets/banner.svg" width="100%" alt="Mohamed Ziad Nabbou" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=22C55E&center=true&vCenter=true&width=720&lines=Specializing+in+AI+%26+Data+Engineering;Building+intelligent%2C+data-driven+products;Python+%7C+Machine+Learning+%7C+Full+Stack" alt="Typing intro" />
 
